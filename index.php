@@ -75,6 +75,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, "UTF-8"); }
     <textarea id="address" name="address" rows="3" required><?= e($data["address"]) ?></textarea>
     <label class="check"><input type="checkbox" name="agree" required> The details above are correct.</label><br>
     <button type="submit">Submit registration</button>
+    <button type="button" id="clear">Clear form</button>
   </form>
 <?php endif; ?>
 </main>
