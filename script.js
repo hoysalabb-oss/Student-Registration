@@ -11,3 +11,13 @@ $(function () {
     }
   });
 });
+
+// Empty every field, including values refilled by PHP after an error
+$(function () {
+  $("#clear").on("click", function () {
+    $("#regForm").find("input, select, textarea").not(":radio, :checkbox").val("");
+    $("#regForm").find(":radio, :checkbox").prop("checked", false);
+    $("#errors").empty();
+    $("#name").focus();
+  });
+});
